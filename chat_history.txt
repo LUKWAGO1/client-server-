@@ -1,0 +1,8 @@
+{"user": "alice", "text": "Hello Bob?", "time": "2025-10-10T12:38:08.379756"}
+{"user": "bob", "text": "I am quite fine, how are you?", "time": "2025-10-10T12:38:28.500421"}
+{"user": "alice", "text": "That's good, tell me is there anything new?", "time": "2025-10-10T12:38:47.839781"}
+{"user": "bob", "text": "Not really!", "time": "2025-10-10T12:39:02.488384"}
+{"user": "testbot", "text": "hello from testbot", "time": "2025-10-10T12:39:20.997627"}
+{"user": "testbot", "text": "hello from testbot", "time": "2026-02-14T15:43:48.226876"}
+{"user": "histbot", "text": "first history message", "time": "2026-02-14T15:46:55.523785"}
+{"user": "histbot", "text": "second history message", "time": "2026-02-14T15:46:55.526478"}
