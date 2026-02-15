@@ -14,7 +14,7 @@ Design goals
 
 Video demo: replace this link with your uploaded demonstration (4–5 minutes including a talking-head intro)
 
-[Software Demo Video](https://you)
+[Software Demo Video](https://youtu.be/P0fgmykGUVM)
 
 ## Quick status
 
@@ -56,7 +56,7 @@ My purpose was to learn and demonstrate TCP networking, concurrent servers, and 
 
 {Provide a link to your YouTube demonstration.  It should be a 4-5 minute demo of the software running (you will need to show two pieces of software running and communicating with each other) and a walkthrough of the code.}
 
-[Software Demo Video](https://youtu.be/2wEZFCqGobI)
+[Software Demo Video](https://youtu.be/P0fgmykGUVM)
 
 # Network Communication
 

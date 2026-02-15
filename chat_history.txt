@@ -6,3 +6,14 @@
 {"user": "testbot", "text": "hello from testbot", "time": "2026-02-14T15:43:48.226876"}
 {"user": "histbot", "text": "first history message", "time": "2026-02-14T15:46:55.523785"}
 {"user": "histbot", "text": "second history message", "time": "2026-02-14T15:46:55.526478"}
+{"user": "alice", "text": " hello alice", "time": "2026-02-15T08:10:24.764001"}
+{"user": "bob", "text": "am very ouk", "time": "2026-02-15T08:11:08.013288"}
+{"user": "alice", "text": "nice am also fine", "time": "2026-02-15T08:11:26.398955"}
+{"user": "bob", "text": "oupython test_list.py           # Test user list request", "time": "2026-02-15T08:46:38.579965"}
+{"user": "bob", "text": "python test_client_send.py    # Test client send", "time": "2026-02-15T08:46:38.872728"}
+{"user": "Lukwago", "text": "how are you lukwa", "time": "2026-02-15T17:54:09.849785"}
+{"user": "Lukwago", "text": "how is the going", "time": "2026-02-15T17:54:41.772486"}
+{"user": "testbot", "text": "hello from testbot", "time": "2026-02-15T18:07:34.135248"}
+{"user": "Lukwago", "text": "How are you there", "time": "2026-02-15T18:17:13.617165"}
+{"user": "tracy", "text": "am doing great how about you", "time": "2026-02-15T18:17:42.566410"}
+{"user": "testbot", "text": "hello from testbot", "time": "2026-02-15T18:18:05.594097"}
